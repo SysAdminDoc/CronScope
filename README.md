@@ -7,6 +7,16 @@
 ![Status](https://img.shields.io/badge/status-active-success)
 ![Dependencies](https://img.shields.io/badge/dependencies-zero%20install-brightgreen)
 
+<p align="center">
+  <a href="https://ko-fi.com/X8K126YVER">
+    <img height="42" src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" alt="Buy me a coffee on Ko-fi" />
+  </a>
+</p>
+
+<p align="center">
+  <sub><em>If this project helps you, a coffee helps me keep working on it.</em></sub>
+</p>
+
 > Full-year cron expression simulator with calendar heatmap visualization, multi-schedule conflict detection, and detailed execution analytics — 100% client-side, zero install.
 
 https://sysadmindoc.github.io/CronScope/
