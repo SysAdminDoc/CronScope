@@ -2,6 +2,10 @@
 
 All notable changes to CronScope will be documented in this file.
 
+## Unreleased
+
+- Fixed: opening the site no longer deletes the offline copies of other sites hosted at the same address.
+
 ## [v0.4.0] - 2026-08-09
 
 - Added Debian-compatible DST handling alongside wall-clock and exact-IANA modes.
